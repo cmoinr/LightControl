@@ -1,0 +1,278 @@
+/* =============================================
+   LightControl - Minecraft/Pixel Neon Style
+   ============================================= */
+
+/* ── Global ── */
+QMainWindow {
+    background: #0a0d0f;
+    color: #e7e7e7;
+}
+
+QWidget {
+    background: transparent;
+    font-family: "Courier New", "Consolas", monospace;
+}
+
+/* ── Title ── */
+QLabel#title {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 34px;
+    font-weight: bold;
+    color: #00ffff;
+    background: #0d1117;
+    padding: 14px 20px;
+    border: 4px solid #00ffff;
+    border-radius: 0px;
+    qproperty-alignment: AlignCenter;
+    letter-spacing: 6px;
+}
+
+/* ── Big brightness value ── */
+QLabel#value {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 52px;
+    font-weight: bold;
+    color: #ffff00;
+    background: transparent;
+    padding: 2px 0px;
+    border: none;
+    border-radius: 0px;
+    qproperty-alignment: AlignCenter;
+}
+
+/* ── Slider — Minecraft style ── */
+QSlider {
+    min-height: 32px;
+}
+
+QSlider::groove:horizontal {
+    height: 14px;
+    background: #161b22;
+    border: 3px solid #00ffff;
+    margin: 0px;
+    border-radius: 0px;
+}
+
+QSlider::handle:horizontal {
+    width: 22px;
+    height: 22px;
+    margin: -8px 0px;
+    background: #ffff00;
+    border: 3px solid #00ffff;
+    border-radius: 0px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: #00ffff;
+    border: 3px solid #ffff00;
+}
+
+QSlider::handle:horizontal:pressed {
+    background: #ff00ff;
+    border: 3px solid #ffff00;
+}
+
+QSlider::sub-page:horizontal {
+    background: #00ffff;
+    border: 3px solid #00ffff;
+    border-radius: 0px;
+}
+
+QSlider::add-page:horizontal {
+    background: #161b22;
+    border: 3px solid #00ffff;
+    border-radius: 0px;
+}
+
+/* ── Presets label ── */
+QLabel#presets-label {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 10px;
+    color: #555555;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 0px;
+    margin: 0px;
+    font-weight: bold;
+    qproperty-alignment: AlignCenter;
+}
+
+/* ── Preset buttons ── */
+QPushButton#preset {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    color: #00ffff;
+    background: #0d1117;
+    border: 3px solid #00ffff;
+    padding: 10px 6px;
+    border-radius: 0px;
+    min-width: 75px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+QPushButton#preset:hover {
+    background: #112a2e;
+    border: 3px solid #ffff00;
+    color: #ffff00;
+}
+
+QPushButton#preset:pressed {
+    background: #00ffff;
+    border: 3px solid #ffff00;
+    color: #0a0d0f;
+    padding: 12px 6px 8px 6px;
+}
+
+/* Preset active highlight */
+QPushButton#preset[active="true"] {
+    background: #00ffff;
+    color: #0a0d0f;
+    border: 3px solid #ffff00;
+}
+
+/* Preset alternating accent colors */
+QPushButton#preset-magenta {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 11px;
+    font-weight: bold;
+    color: #ff00ff;
+    background: #0d1117;
+    border: 3px solid #ff00ff;
+    padding: 10px 6px;
+    border-radius: 0px;
+    min-width: 75px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+QPushButton#preset-magenta:hover {
+    background: #2a112e;
+    border: 3px solid #ffff00;
+    color: #ffff00;
+}
+
+QPushButton#preset-magenta:pressed {
+    background: #ff00ff;
+    border: 3px solid #ffff00;
+    color: #0a0d0f;
+    padding: 12px 6px 8px 6px;
+}
+
+QPushButton#preset-magenta[active="true"] {
+    background: #ff00ff;
+    color: #0a0d0f;
+    border: 3px solid #ffff00;
+}
+
+/* ── Hotkeys section ── */
+QFrame#hotkeys-frame {
+    background: #0d1117;
+    border: 3px solid #00ffff;
+    border-radius: 0px;
+    padding: 0px;
+}
+
+QLabel#hotkeys-title {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffff00;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    background: transparent;
+    padding: 4px 0px;
+    qproperty-alignment: AlignCenter;
+}
+
+QLabel#hotkey-item {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 14px;
+    color: #00ffff;
+    background: transparent;
+    padding: 4px 0px;
+    qproperty-alignment: AlignCenter;
+}
+
+/* ── Toggle button — ON state ── */
+QPushButton#toggle-btn {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: #0a0d0f;
+    background: #00ffff;
+    border: 3px solid #00ffff;
+    padding: 12px 18px;
+    border-radius: 0px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    min-width: 160px;
+}
+
+QPushButton#toggle-btn:hover {
+    background: #55ffff;
+    border: 3px solid #ffff00;
+}
+
+QPushButton#toggle-btn:pressed {
+    background: #009999;
+    border: 3px solid #ffff00;
+    padding: 14px 18px 10px 18px;
+}
+
+/* ── Toggle button — OFF state ── */
+QPushButton#toggle-btn[active="false"] {
+    background: #1a1a1a;
+    border: 3px solid #444444;
+    color: #666666;
+}
+
+QPushButton#toggle-btn[active="false"]:hover {
+    background: #2a2a2a;
+    border: 3px solid #00ffff;
+    color: #00ffff;
+}
+
+QPushButton#toggle-btn[active="false"]:pressed {
+    background: #333333;
+    border: 3px solid #ffff00;
+    padding: 14px 18px 10px 18px;
+}
+
+/* ── Quit button ── */
+QPushButton#quit-btn {
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: #ff00ff;
+    background: #0d1117;
+    border: 3px solid #ffff00;
+    padding: 12px 18px;
+    border-radius: 0px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    min-width: 120px;
+}
+
+QPushButton#quit-btn:hover {
+    background: #2a2a11;
+    border: 3px solid #ff00ff;
+    color: #ffff00;
+}
+
+QPushButton#quit-btn:pressed {
+    background: #ff00ff;
+    border: 3px solid #ffff00;
+    color: #0a0d0f;
+    padding: 14px 18px 10px 18px;
+}
+
+/* ── Separator line ── */
+QFrame#separator {
+    background: #00ffff;
+    border: none;
+    max-height: 3px;
+    min-height: 3px;
+}
+
